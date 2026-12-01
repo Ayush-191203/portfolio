@@ -48,10 +48,13 @@
 					<span class="relative flex size-2"><span class="ping absolute inset-0 rounded-full bg-ok"></span><span class="relative size-2 rounded-full bg-ok"></span></span>
 					Open to AI Engineer roles<span class="hidden sm:inline"> · Mumbai · relocation / remote</span>
 				</p>
-				<p class="mt-7 text-lg font-medium text-fg-2">Hi, I'm {profile.name} —</p>
-				<h1 class="mt-2 text-[42px] leading-[1.04] font-semibold tracking-[-0.035em] text-balance sm:text-6xl lg:text-[68px]">
-					AI Engineer building LLM systems that <span class="text-gradient">cite every claim.</span>
+				<p class="mt-7 text-lg font-medium text-fg-2">Hi, I'm</p>
+				<h1 class="mt-1 pb-1 text-[50px] leading-[1] font-bold tracking-[-0.045em] whitespace-nowrap sm:text-7xl lg:text-[92px]">
+					<span class="text-gradient">{profile.name}</span>
 				</h1>
+				<p class="mt-5 text-[26px] leading-[1.15] font-semibold tracking-[-0.03em] text-balance sm:text-4xl lg:text-[40px]">
+					AI Engineer building LLM systems that <span class="text-accent">cite every claim.</span>
+				</p>
 				<p class="mt-6 max-w-xl text-[17px] leading-relaxed text-pretty text-fg-2 sm:text-lg">
 					Agentic RAG, multi-agent orchestration and document intelligence in production at
 					<a href="https://irisregtech.com" target="_blank" rel="noopener" class="font-medium text-fg underline decoration-line-strong underline-offset-4 hover:decoration-accent">IRIS RegTech</a>.
