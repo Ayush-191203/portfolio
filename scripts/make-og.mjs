@@ -12,28 +12,28 @@ const metrics = [
 ];
 const html = `<!doctype html><html><head><style>
 *{margin:0;box-sizing:border-box}
-body{width:1200px;height:630px;font-family:'Segoe UI',Inter,Arial,sans-serif;color:#eef0f5;overflow:hidden;background:#0b0d14}
+body{width:1200px;height:630px;font-family:'Segoe UI',Inter,Arial,sans-serif;color:#f3f3f8;overflow:hidden;
+background:radial-gradient(700px 420px at 0% 0%,rgba(124,108,255,.45),transparent 70%),radial-gradient(640px 420px at 100% 100%,rgba(34,200,255,.25),transparent 70%),#07070d}
+.grid{position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.07) 1px,transparent 1px);background-size:26px 26px}
 .wrap{position:relative;padding:64px 72px}
-.pill{display:inline-flex;gap:10px;align-items:center;border:1px solid rgba(238,240,245,.12);background:#11141c;border-radius:10px;padding:8px 16px;font-size:20px;color:#a3a9b8}
-.dot{width:10px;height:10px;border-radius:50%;background:#4cc38a}
-h1{margin-top:30px;font-size:80px;letter-spacing:-2.4px;font-weight:600;line-height:1}
-h2{margin-top:18px;font-size:38px;font-weight:500;letter-spacing:-0.8px;color:#a3a9b8}
-.g{color:#eef0f5}
-.g sup{font-family:Consolas,monospace;font-size:20px;color:#8db8ff;margin-left:2px}
-.chips{margin-top:26px;display:flex;gap:22px}
-.chip{font-family:Consolas,monospace;font-size:19px;color:#a3a9b8}
+.pill{display:inline-flex;gap:10px;align-items:center;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.05);border-radius:99px;padding:8px 16px;font-size:20px;color:#c9c8da}
+.dot{width:10px;height:10px;border-radius:50%;background:#45e0a2;box-shadow:0 0 12px #45e0a2}
+h1{margin-top:30px;font-size:76px;letter-spacing:-3px;font-weight:800;line-height:1}
+h2{margin-top:16px;font-size:38px;font-weight:600;letter-spacing:-1px}
+.g{background:linear-gradient(100deg,#a99dff,#4fd6ff);-webkit-background-clip:text;color:transparent}
+.chips{margin-top:26px;display:flex;gap:10px}
+.chip{font-family:Consolas,monospace;font-size:19px;padding:7px 14px;border-radius:99px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.05);color:#d4d2ee}
 .m{position:absolute;left:72px;right:72px;bottom:56px;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.card{border:1px solid rgba(238,240,245,.1);background:#11141c;border-radius:14px;padding:18px 22px}
-.v{font-size:44px;font-weight:500;letter-spacing:-1px;font-variant-numeric:tabular-nums}
-.card:first-child .v{color:#8db8ff}
-.l{font-size:18px;color:#7f879a;margin-top:2px}
-</style></head><body><div class="wrap">
+.card{border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.04);border-radius:18px;padding:18px 22px}
+.v{font-size:44px;font-weight:700;letter-spacing:-1.5px}
+.l{font-size:18px;color:#a9a7c7;margin-top:2px}
+</style></head><body><div class="grid"></div><div class="wrap">
 <div class="pill"><span class="dot"></span>Open to AI Engineer roles · Mumbai · relocation / remote</div>
 <h1>Ayush Tikone</h1>
-<h2>AI Engineer · <span class="g">LLM systems that cite every claim<sup>[1]</sup></span></h2>
+<h2>AI Engineer · <span class="g">LLM systems that cite every claim</span></h2>
 <div class="chips">${chips.map((c) => `<span class="chip">${c}</span>`).join('')}</div>
 </div>
-<div class="m">${metrics.map(([v, l]) => `<div class="card"><div class="v">${v}</div><div class="l">${l}</div></div>`).join('')}</div>
+<div class="m">${metrics.map(([v, l]) => `<div class="card"><div class="v g">${v}</div><div class="l">${l}</div></div>`).join('')}</div>
 </body></html>`;
 
 const b = await chromium.launch();
