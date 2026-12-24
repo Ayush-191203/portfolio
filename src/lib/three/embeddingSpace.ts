@@ -12,18 +12,18 @@ const PER = 170;
 type Palette = { a: THREE.Color; b: THREE.Color; c: THREE.Color; link: THREE.Color; query: THREE.Color };
 const palettes: Record<'dark' | 'light', Palette> = {
 	dark: {
-		a: new THREE.Color('#8f80ff'),
-		b: new THREE.Color('#4fd6ff'),
-		c: new THREE.Color('#f0abfc'),
-		link: new THREE.Color('#bdb4ff'),
+		a: new THREE.Color('#3f7cf0'),
+		b: new THREE.Color('#8db8ff'),
+		c: new THREE.Color('#9aa3b8'),
+		link: new THREE.Color('#a9c8ff'),
 		query: new THREE.Color('#ffffff')
 	},
 	light: {
-		a: new THREE.Color('#5b47f5'),
-		b: new THREE.Color('#0891b2'),
-		c: new THREE.Color('#c026d3'),
-		link: new THREE.Color('#5b47f5'),
-		query: new THREE.Color('#1e1b4b')
+		a: new THREE.Color('#2459d6'),
+		b: new THREE.Color('#5b8def'),
+		c: new THREE.Color('#6b7487'),
+		link: new THREE.Color('#2459d6'),
+		query: new THREE.Color('#111827')
 	}
 };
 
